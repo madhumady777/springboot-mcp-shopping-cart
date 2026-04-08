@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "shopping-cart": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "/Users/MadhusudanReddy/Downloads/shopping-cart/target/shopping-cart.jar"
+      ]
+    }
+  }
+}
